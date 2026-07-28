@@ -1,17 +1,42 @@
 @font-face {
-  font-family: 'Open Sans';
-  src: url("./fonts/OpenSans-VariableFont_wdth,wght.ttf") format('truetype');
+  font-family: "Open Sans";
+  src: url("./fonts/OpenSans-VariableFont_wdth,wght.ttf") format("truetype");
 }
 
 @font-face {
-  font-family: 'Work Sans';
-  src: url("./fonts/WorkSans-VariableFont_wght.ttf") format('truetype');
+  font-family: "Work Sans";
+  src: url("./fonts/WorkSans-VariableFont_wght.ttf") format("truetype");
 }
 
+:root {
+  color-scheme: dark;
+  --sozless-canvas: #101013;
+  --sozless-chrome: rgba(24, 24, 28, 0.96);
+  --sozless-raised: rgba(255, 255, 255, 0.07);
+  --sozless-raised-hover: rgba(255, 255, 255, 0.11);
+  --sozless-border: rgba(255, 255, 255, 0.09);
+  --sozless-text: #ffffff;
+  --sozless-muted: rgba(255, 255, 255, 0.62);
+  --sozless-accent: #ff375f;
+  --sozless-accent-soft: rgba(255, 55, 95, 0.16);
+}
+
+* { box-sizing: border-box; }
 html, body, #app {
   margin: 0;
   height: 100%;
-  color: #EEEEEE;
-  font-family: 'Work Sans', sans-serif;
+  color: var(--sozless-text);
+  background: var(--sozless-canvas);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Work Sans", sans-serif;
   overflow: hidden;
+}
+button, input { font: inherit; }
+button:focus-visible { outline: 2px solid rgba(255, 55, 95, 0.78); outline-offset: -2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
